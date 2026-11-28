@@ -71,7 +71,7 @@ The scorecard needs no labels and does not judge who was counted; it shows how f
 | `match_threshold` | Cosine similarity at or above which a face matches a known visitor. |
 | `registration_min_quality` | Crop quality threshold (0–1). Quality is the lowest of detector score, face size, sharpness and frontalness. |
 | `exit_grace_s` | Grace period for exits, in seconds. |
-| `num_threads` | CPU threads for ONNX Runtime and OpenCV (0 = all cores). |
+| `num_threads` | CPU threads for ONNX Runtime and OpenCV (0 = use the project's configured CPU thread cap (up to 4 threads)). |
 | `models` | Paths to the detector and recogniser ONNX files, relative to `config.json`. |
 
 ## Output (`--out` directory)
